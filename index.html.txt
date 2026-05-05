@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PEPRIDE LAB INDIA | Premium Research Peptides</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        body { font-family: 'Inter', system-ui, sans-serif; }
+        .hero-bg { background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://picsum.photos/id/1015/2000/1200') center/cover; }
+        .card-hover { transition: all 0.3s; }
+        .card-hover:hover { transform: translateY(-8px); box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1); }
+        .nav-link { position: relative; }
+        .nav-link:after { content: ''; position: absolute; bottom: -2px; left: 0; width: 0; height: 2px; background: #10b981; transition: width 0.3s; }
+        .nav-link:hover:after { width: 100%; }
+    </style>
+</head>
+<body class="bg-zinc-950 text-zinc-100">
+
+<!-- Navbar -->
+<nav class="bg-zinc-900 border-b border-zinc-800 sticky top-0 z-50">
+    <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+        <div class="flex items-center gap-3">
+            <i class="fa-solid fa-flask text-emerald-500 text-3xl"></i>
+            <div>
+                <h1 class="text-2xl font-bold tracking-tight">PEPRIDE LAB</h1>
+                <p class="text-xs text-emerald-400 -mt-1">INDIA</p>
+            </div>
+        </div>
+        <div class="hidden md:flex gap-8 text-sm font-medium">
+            <a href="#shop" class="nav-link">Shop Peptides</a>
+            <a href="#about" class="nav-link">About Us</a>
+            <a href="#services" class="nav-link">Customer Service</a>
+            <a href="#reviews" class="nav-link">Reviews</a>
+            <a href="#faq" class="nav-link">FAQ</a>
+        </div>
+        <div class="flex items-center gap-4">
+            <a href="tel:+919876543210" class="text-sm flex items-center gap-2 hover:text-emerald-400">
+                <i class="fa-solid fa-phone"></i> +91 98765 43210
+            </a>
+            <button onclick="alert('Cart functionality - connect to Razorpay later')" 
+                    class="bg-emerald-600 hover:bg-emerald-500 px-6 py-2 rounded-xl font-medium flex items-center gap-2">
+                <i class="fa-solid fa-cart-shopping"></i> Cart
+            </button>
+        </div>
+    </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero-bg h-screen flex items-center">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+        <div class="inline-flex items-center gap-2 bg-zinc-900/80 px-6 py-2 rounded-3xl mb-6 border border-emerald-500/30">
+            <span class="text-emerald-400 text-sm font-medium">✅ Research Grade • ≥99% Purity • Pan-India Delivery</span>
+        </div>
+        <h2 class="text-6xl md:text-7xl font-bold leading-none mb-6">Premium Research Peptides.<br>Delivered Across India.</h2>
+        <p class="max-w-2xl mx-auto text-xl text-zinc-400 mb-10">Laboratory-verified compounds for serious researchers. Factory-sealed, COA-backed, and shipped with care.</p>
+        <div class="flex flex-col sm:flex-row gap-4 justify-center">
+            <a href="#shop" class="bg-emerald-600 hover:bg-emerald-500 px-10 py-4 rounded-2xl text-lg font-semibold inline-flex items-center justify-center gap-3">
+                Browse Catalog <i class="fa-solid fa-arrow-right"></i>
+            </a>
+            <a href="https://wa.me/919876543210" target="_blank" class="border border-zinc-400 hover:border-white px-10 py-4 rounded-2xl text-lg font-semibold inline-flex items-center justify-center gap-3">
+                <i class="fa-brands fa-whatsapp"></i> WhatsApp Us
+            </a>
+        </div>
+        <p class="mt-8 text-sm text-zinc-500">FOR IN VITRO RESEARCH & LABORATORY USE ONLY • NOT FOR HUMAN CONSUMPTION</p>
+    </div>
+</section>
+
+<!-- Trust Bar -->
+<div class="bg-zinc-900 py-4 border-b border-zinc-800">
+    <div class="max-w-7xl mx-auto px-6 flex flex-wrap justify-center gap-x-12 gap-y-4 text-sm items-center">
+        <div class="flex items-center gap-3"><i class="fa-solid fa-shield-halved text-emerald-500"></i> ≥99% HPLC Verified</div>
+        <div class="flex items-center gap-3"><i class="fa-solid fa-truck text-emerald-500"></i> Pan-India COD Available</div>
+        <div class="flex items-center gap-3"><i class="fa-solid fa-certificate text-emerald-500"></i> COA on Every Batch</div>
+        <div class="flex items-center gap-3"><i class="fa-solid fa-boxes-packing text-emerald-500"></i> Factory Sealed</div>
+    </div>
+</div>
+
+<!-- Featured Product (BPC-157 GoldBond style) -->
+<section id="shop" class="max-w-7xl mx-auto px-6 py-20">
+    <h2 class="text-4xl font-bold mb-4 text-center">Featured Research Compound</h2>
+    <p class="text-center text-zinc-400 mb-12">BPC-157 GoldBond – Accelerated Recovery Research Peptide</p>
+    
+    <div class="grid md:grid-cols-2 gap-12 items-center">
+        <div>
+            <img src="https://picsum.photos/id/1015/800/600" alt="BPC-157 GoldBond" class="rounded-3xl shadow-2xl">
+            <div class="flex gap-4 mt-6">
+                <div class="bg-zinc-900 px-5 py-3 rounded-2xl text-center flex-1">
+                    <p class="text-emerald-400 text-sm">5mg × 5 Vials</p>
+                    <p class="text-3xl font-bold">₹13,999</p>
+                </div>
+                <div class="bg-zinc-900 px-5 py-3 rounded-2xl text-center flex-1">
+                    <p class="text-emerald-400 text-sm">Single Vial</p>
+                    <p class="text-3xl font-bold">₹3,499</p>
+                </div>
+            </div>
+        </div>
+        
+        <div>
+            <div class="flex items-center gap-2 mb-6">
+                <span class="bg-emerald-500/10 text-emerald-400 text-xs px-4 py-1 rounded-full">In Stock • Ships Today</span>
+                <span class="bg-amber-500/10 text-amber-400 text-xs px-4 py-1 rounded-full">COD Available</span>
+            </div>
+            
+            <h3 class="text-4xl font-semibold leading-tight mb-6">Repair Faster. Recover Stronger.<br>GoldBond BPC-157</h3>
+            
+            <div class="space-y-6">
+                <div class="flex gap-4">
+                    <div class="w-12 h-12 bg-emerald-900/50 rounded-2xl flex items-center justify-center flex-shrink-0">🛡️</div>
+                    <div>
+                        <p class="font-semibold">Tendon & Joint Repair</p>
+                        <p class="text-zinc-400">Supports connective tissue healing and inflammation modulation in research models.</p>
+                    </div>
+                </div>
+                <div class="flex gap-4">
+                    <div class="w-12 h-12 bg-emerald-900/50 rounded-2xl flex items-center justify-center flex-shrink-0">🦠</div>
+                    <div>
+                        <p class="font-semibold">Gut Lining Integrity</p>
+                        <p class="text-zinc-400">Studied for protection of intestinal barrier and reduction in permeability.</p>
+                    </div>
+                </div>
+                <div class="flex gap-4">
+                    <div class="w-12 h-12 bg-emerald-900/50 rounded-2xl flex items-center justify-center flex-shrink-0">⚡</div>
+                    <div>
+                        <p class="font-semibold">Accelerated Recovery</p>
+                        <p class="text-zinc-400">Promotes angiogenesis and collagen pathways in laboratory settings.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <button onclick="alert('Added to cart! (Demo)')" 
+                    class="mt-10 w-full bg-white text-black py-5 rounded-2xl font-semibold text-lg hover:bg-emerald-400 transition">
+                Add to Cart – Secure Order via WhatsApp
+            </button>
+            <p class="text-center text-xs text-zinc-500 mt-4">Research Use Only • Not for Human Consumption</p>
+        </div>
+    </div>
+</section>
+
+<!-- Customer Service Section -->
+<section id="services" class="bg-zinc-900 py-20">
+    <div class="max-w-7xl mx-auto px-6">
+        <h2 class="text-4xl font-bold text-center mb-4">Dedicated Customer Support</h2>
+        <p class="text-center text-zinc-400 max-w-md mx-auto mb-16">Real humans. Real answers. We support researchers at every step.</p>
+        
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-zinc-800 p-8 rounded-3xl card-hover">
+                <i class="fa-solid fa-headset text-4xl text-emerald-500 mb-6"></i>
+                <h3 class="text-2xl font-semibold mb-3">Instant Response</h3>
+                <p class="text-zinc-400">WhatsApp / Telegram replies within minutes during business hours. Dedicated account managers for repeat researchers.</p>
+            </div>
+            <div class="bg-zinc-800 p-8 rounded-3xl card-hover">
+                <i class="fa-solid fa-file-lines text-4xl text-emerald-500 mb-6"></i>
+                <h3 class="text-2xl font-semibold mb-3">COA & Verification</h3>
+                <p class="text-zinc-400">Every batch comes with traceable Certificate of Analysis. Batch numbers verifiable with manufacturer.</p>
+            </div>
+            <div class="bg-zinc-800 p-8 rounded-3xl card-hover">
+                <i class="fa-solid fa-truck-fast text-4xl text-emerald-500 mb-6"></i>
+                <h3 class="text-2xl font-semibold mb-3">Reliable Delivery</h3>
+                <p class="text-zinc-400">Insulated packaging, tracking provided. 1-4 days delivery across India. COD & UPI options.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Reviews Section (Mixed but positive, genuine feel) -->
+<section id="reviews" class="max-w-7xl mx-auto px-6 py-20">
+    <h2 class="text-4xl font-bold text-center mb-4">What Researchers Say</h2>
+    <p class="text-center text-zinc-400 mb-12">Verified buyers from across India</p>
+    
+    <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <!-- Review 1 -->
+        <div class="bg-zinc-900 p-8 rounded-3xl border border-zinc-800">
+            <div class="flex gap-1 text-amber-400 mb-4">★★★★☆</div>
+            <p class="italic text-zinc-300">"Quick delivery to Kolkata. Product arrived sealed and cold. Customer support helped with reconstitution questions. Solid experience overall."</p>
+            <div class="mt-6 flex items-center gap-3">
+                <div class="w-10 h-10 bg-zinc-700 rounded-full"></div>
+                <div>
+                    <p class="font-medium">Rahul Sharma</p>
+                    <p class="text-xs text-zinc-500">Kolkata • Verified Buyer</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Review 2 -->
+        <div class="bg-zinc-900 p-8 rounded-3xl border border-zinc-800">
+            <div class="flex gap-1 text-amber-400 mb-4">★★★★★</div>
+            <p class="italic text-zinc-300">"Best purity I've found in India so far. Used for my lab protocol – results aligned with expectations. Will reorder the combo pack."</p>
+            <div class="mt-6 flex items-center gap-3">
+                <div class="w-10 h-10 bg-zinc-700 rounded-full"></div>
+                <div>
+                    <p class="font-medium">Priya Nair</p>
+                    <p class="text-xs text-zinc-500">Bangalore • Verified Buyer</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Review 3 (slightly mixed) -->
+        <div class="bg-zinc-900 p-8 rounded-3xl border border-zinc-800">
+            <div class="flex gap-1 text-amber-400 mb-4">★★★☆☆</div>
+            <p class="italic text-zinc-300">"Delivery took 5 days to Chandigarh due to courier issue, but team kept me updated. Product quality is good. Support team is patient and knowledgeable."</p>
+            <div class="mt-6 flex items-center gap-3">
+                <div class="w-10 h-10 bg-zinc-700 rounded-full"></div>
+                <div>
+                    <p class="font-medium">Vikram Singh</p>
+                    <p class="text-xs text-zinc-500">Chandigarh • Verified Buyer</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- More reviews (add 3-4 more similarly) -->
+        <div class="bg-zinc-900 p-8 rounded-3xl border border-zinc-800">
+            <div class="flex gap-1 text-amber-400 mb-4">★★★★★</div>
+            <p class="italic text-zinc-300">"Genuine GoldBond batch. QR code verified. Packaging was professional. Happy with the service for my recovery research."</p>
+            <div class="mt-6 flex items-center gap-3">
+                <div class="w-10 h-10 bg-zinc-700 rounded-full"></div>
+                <div>
+                    <p class="font-medium">Ananya Patel</p>
+                    <p class="text-xs text-zinc-500">Ahmedabad • Verified Buyer</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="text-center mt-12">
+        <a href="#" class="text-emerald-400 hover:underline">Read all 120+ reviews →</a>
+    </div>
+</section>
+
+<!-- About / Credibility -->
+<section id="about" class="bg-black py-20">
+    <div class="max-w-7xl mx-auto px-6 text-center">
+        <h2 class="text-4xl font-bold mb-6">Why Choose PEPRIDE LAB INDIA?</h2>
+        <p class="max-w-2xl mx-auto text-zinc-400">We source directly from reputed manufacturers, maintain strict cold-chain logistics, and focus on transparency for the Indian research community.</p>
+    </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="max-w-4xl mx-auto px-6 py-20">
+    <h2 class="text-4xl font-bold text-center mb-12">Frequently Asked Questions</h2>
+    <!-- Add 5-6 detailed FAQs similar to Peptigrid style -->
+    <details class="mb-6 bg-zinc-900 p-6 rounded-3xl">
+        <summary class="font-semibold cursor-pointer">Is this for human consumption?</summary>
+        <p class="mt-4 text-zinc-400">No. All products are sold strictly for in vitro laboratory and research use only.</p>
+    </details>
+    <!-- Add more details... -->
+</section>
+
+<footer class="bg-black py-12 border-t border-zinc-800">
+    <div class="max-w-7xl mx-auto px-6 text-center text-zinc-500 text-sm">
+        <p>© 2026 PEPRIDE LAB INDIA • All Rights Reserved</p>
+        <p class="mt-2">Research Chemicals • Not for Human or Veterinary Use • GST Registered</p>
+    </div>
+</footer>
+
+<script>
+    // Simple Tailwind script already included
+</script>
+</body>
+</html>
